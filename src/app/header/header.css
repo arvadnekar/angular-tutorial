@@ -1,0 +1,23 @@
+nav {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  margin-left: auto;   /* 🔑 pushes links to the right */
+  padding: 0;
+}
+
+ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+.active {
+  background-color: red;
+  font-weight: bold;
+}
