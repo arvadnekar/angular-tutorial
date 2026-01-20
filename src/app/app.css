@@ -1,0 +1,47 @@
+/* .btn{
+  width: 80px;
+  height: 80px;
+  margin: 10px;
+  font-size: 16px;
+  border-radius: 50px;
+  color: white;
+  cursor: pointer;
+ border: 1px solid black;
+}
+.bg-red{
+  background-color: red;
+}
+.bg-blue{
+  background-color: black;
+}
+.bg-green{
+  background-color: green;
+}
+.btn:hover{
+  border: 1px solid white;
+}
+.count{
+    width: 100px;
+    background:gray;
+    padding: 10px; ;
+    font-size:30 ;
+    border-radius: 10px ;
+    margin: auto;
+    margin-bottom:30 ;
+  } */
+/* 
+h1{
+  background-color: orange;
+  color: white;
+  padding: 10px;
+  } */
+   /* .task-list{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    padding: 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+   } */
+  .error{
+      color:red;
+    }
